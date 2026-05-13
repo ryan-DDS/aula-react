@@ -1,0 +1,11 @@
+-app
+    --api
+        ---usuários -> (route.js)
+        ----[id] -> (router.js)
+    --cadastro -> (page.js)
+    --usuarios -> (page.js)
+-componentes
+    --sections
+    --ui
+
+-lib -> (db.js)
